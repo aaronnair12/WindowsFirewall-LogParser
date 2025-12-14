@@ -146,7 +146,7 @@ git clone https://github.com/aaronnair12/WindowsFirewall-LogParser.git
 
 ## 📘 **Tutorial**
 
-#### 1. Verify that all [Dependencies](#🔗-dependencies) are met
+#### 1. Verify that all [Dependencies](#-dependencies) are met
 
 #### 2. Run `WindowsFirewall_LogParser.py`
 
